@@ -1,0 +1,10 @@
+{
+  "naveenkumar7112004@gmai.com": {
+    "id": "fb02637c-8aa7-4840-adab-e93948582572",
+    "email": "naveenkumar7112004@gmai.com",
+    "name": "Naveenkumar",
+    "password_hash": "scrypt:32768:8:1$7cAatKB95IXFXMTq$45fdaeaa7d339640538eafa30d1bec79992633523f8fb14b5f7ce83cc9cfaf6e9c8b7f9c966fc5c1ba2f7bf60ed9c0774d7d9a45b0a685b3672adbba9504bbaf",
+    "kdf_salt": "ZPUAiWaJzK9jfPEr6f53pQ==",
+    "created_at": 1781875907.9869533
+  }
+}
